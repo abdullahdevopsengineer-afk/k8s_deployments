@@ -1,4 +1,4 @@
-````md
+
 # 🚀 Kubernetes MERN Stack + Monitoring (Kind + Helm)
 
 This project demonstrates how to deploy a **MERN stack application on Kubernetes using Kind cluster** with **Prometheus & Grafana monitoring using Helm**.
@@ -22,6 +22,7 @@ K8S --> BE
 K8S --> DB
 K8S --> PROM
 K8S --> GRAF
+
 ````
 
 ---
